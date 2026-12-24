@@ -1,34 +1,52 @@
-#### Olá, eu sou Euriandes Jales 👋
+# Olá, eu sou Euriandes Jales 👋
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+5584994092835)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCuoduoTUH4ubF2Wi31lIHrg)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/euriandes-jales-65b596201/)
+**Linux, Redes, Automação e Segurança** · Natal/RN · [LinkedIn](https://www.linkedin.com/in/euriandesjales/) · [WhatsApp](https://wa.me/5584994092835)
 
-### Sobre mim
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square&logo=linux&logoColor=FCC624)
+![openSUSE](https://img.shields.io/badge/openSUSE-24292f?style=flat-square&logo=opensuse&logoColor=73BA25)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-24292f?style=flat-square&logo=archlinux&logoColor=1793D1)
+![Bash](https://img.shields.io/badge/Bash-24292f?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=FFD43B)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=2496ED)
+![Podman](https://img.shields.io/badge/Podman-24292f?style=flat-square&logo=podman&logoColor=B07CC6)
+![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=F05033)
+![n8n](https://img.shields.io/badge/n8n-24292f?style=flat-square&logo=n8n&logoColor=EA4B71)
 
-Profissional de **Infraestrutura de TI e Redes** com foco em **Segurança Defensiva (Blue Team)**, administração Linux e automação de processos. Atuo como Bolsista de TI no **IFRN (Campus Parnamirim)**, operando suporte técnico N1/N2, diagnóstico de redes, manutenção de hardware e padronização de ambientes via scripts.
+Desde setembro de 2026, sou bolsista de TI e Infraestrutura no IFRN Campus Parnamirim, onde também curso o Técnico em Redes de Computadores. Na bolsa, atendo chamados de 1º e 2º nível, corrijo falhas de rede, faço manutenção de equipamentos, instalo Windows e Linux, recupero dados e automatizo rotinas com Bash e Python.
 
-* **Formação & Certificações:** Graduando em **Aprendizado de Máquina** e Técnico em **Redes de Computadores** (IFRN); certificado **Cisco CCNA** e **Git/GitHub (Microsoft Learn)**.
-* **Segurança & Infraestrutura:** Administração e *hardening* de sistemas Linux (UFW, ClamAV, OpenVPN, Firejail, detecção de rootkits), redes TCP/IP, conteinerização com Docker e resposta/triagem de incidentes.
-* **Automação & IA Aplicada:** Desenvolvimento de scripts em **Bash** e **Python**, fluxos automatizados com **n8n** e integração de modelos de IA local e agentes multi-LLM (**CrewAI**).
-* **Suporte & Hardware:** Manutenção corretiva de estações de trabalho, periféricos e dispositivos móveis (diagnóstico, reparo e troca de módulos), além de clonagem de discos e recuperação de dados.
+Fora dela, mantenho projetos abertos de automação e segurança para Linux. Uso openSUSE Tumbleweed no dia a dia e faço parte da comunidade Arch Linux Brasil.
 
-Timento Linux e contêineres Docker reprodutíveis.
+## Projetos
 
-### Tecnologias e Ferramentas
+- **[security-hardening-toolkit](https://github.com/EuriandesJales/security-hardening-toolkit)** · Bash e Python · em fase de testes\
+  Meu projeto principal. Um comando configura firewall, proteção de SSH, DNS criptografado, antivírus, detecção de rootkits e sandbox em computadores Linux. Tem simulação (`--dry-run`) e testes automatizados em 5 distribuições.
+- **[linux-bootstrap](https://github.com/EuriandesJales/linux-bootstrap)** · Bash · `devbox` pronto, pós-instalação em revisão\
+  Scripts que preparam Arch, Ubuntu e openSUSE depois da instalação, e o `devbox`, um ambiente de terminal reproduzível para contêineres, VMs e WSL.
+- **[docker-web-lab](https://github.com/EuriandesJales/docker-web-lab)** · Docker Compose · laboratório pronto\
+  WordPress e MySQL, com o banco em rede interna, volumes persistentes e verificação de saúde.
+- **[Estudos](https://github.com/EuriandesJales/Estudos)** · Obsidian · em uso contínuo\
+  Caderno aberto de redes, Linux, segurança e programação. Tem notas, scripts, provas de conceito e exercícios de Python, Java, HTML e CSS.
+- **[EmpendaTec](https://github.com/EuriandesJales/EmpendaTec)** · Python, CrewAI e Streamlit · arquivado como portfólio\
+  Prova de conceito de um assistente com agentes de IA que responde a microempreendedores sobre preço, divulgação e tarefas repetitivas.
+- **[Jacynal](https://github.com/EuriandesJales/Hackaton_IFRN2026)** · hackathon, equipe de 4 pessoas · concluído\
+  Aplicativo de compra coletiva para mercadinhos de bairro, **4º lugar no Conecta Talentos 2026**, do IFRN Parnamirim. Cuidei da documentação, do pitch e da unificação dos módulos.
 
-<p align="left">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img alt="Arch Linux" src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge"/>
-  <img alt="CachyOS" src="https://img.shields.io/badge/CachyOS-000000?style=for-the-badge&logo=arch-linux&logoColor=00ff00"/>
-  <img alt="Bash Script" src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white"/>
-  <img alt="Markdown" src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"/>
-</p>
+Desenvolvo com assistência de IA, e a coautoria aparece nos commits recentes.
+
+## Tecnologias
+
+- **Linux:** openSUSE, Arch, Ubuntu, systemd, Docker Compose e Podman\
+  *Em estudo:* servidores DNS, DHCP, web e Samba
+- **Redes:** configuração de IP, rotas e DNS, SSH e diagnóstico de conectividade\
+  *Em estudo:* IPv6, VLSM, OSPF e VLAN no Packet Tracer; cabeamento estruturado
+- **Automação:** Bash, Python, Git, n8n, CrewAI e skills para Claude\
+  *Em estudo:* Ansible, Terraform e Netmiko
+- **Segurança:** UFW, fail2ban, ClamAV, Firejail, GPG e OpenVPN\
+  *Em estudo:* CTFs no TryHackMe, para o TCC
+
+## Formação e cursos
+
+- **Técnico em Redes de Computadores**, IFRN Campus Parnamirim (cursando, 2025 a 2027)
+- **CCNA**, Cisco Networking Academy (curso concluído)
+- **Git e GitHub**, Microsoft Learn (concluído)
+- **Python 3+**, Udemy (em andamento)
