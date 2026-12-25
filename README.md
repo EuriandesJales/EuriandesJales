@@ -18,7 +18,7 @@ Fora dela, mantenho projetos abertos de automação e segurança para Linux. Uso
 
 ## Projetos
 
-- **[security-hardening-toolkit](https://github.com/EuriandesJales/security-hardening-toolkit)** · Bash e Python · em fase de testes\
+- **[ProtegoLinux](https://github.com/EuriandesJales/ProtegoLinux)** · Bash e Python · em fase de testes\
   Meu projeto principal. Um comando configura firewall, proteção de SSH, DNS criptografado, antivírus, detecção de rootkits e sandbox em computadores Linux. Tem simulação (`--dry-run`) e testes automatizados em 5 distribuições.
 - **[linux-bootstrap](https://github.com/EuriandesJales/linux-bootstrap)** · Bash · `devbox` pronto, pós-instalação em revisão\
   Scripts que preparam Arch, Ubuntu e openSUSE depois da instalação, e o `devbox`, um ambiente de terminal reproduzível para contêineres, VMs e WSL.
