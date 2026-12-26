@@ -20,11 +20,11 @@ Fora dela, mantenho projetos abertos de automação e segurança para Linux. Uso
 
 - **[ProtegoLinux](https://github.com/EuriandesJales/ProtegoLinux)** · Bash e Python · em fase de testes\
   Meu projeto principal. Um comando configura firewall, proteção de SSH, DNS criptografado, antivírus, detecção de rootkits e sandbox em computadores Linux. Tem simulação (`--dry-run`) e testes automatizados em 5 distribuições.
-- **[linux-bootstrap](https://github.com/EuriandesJales/linux-bootstrap)** · Bash · `devbox` pronto, pós-instalação em revisão\
+- **[KitMagoLinux](https://github.com/EuriandesJales/KitMagoLinux)** · Bash · `devbox` pronto, pós-instalação em revisão\
   Scripts que preparam Arch, Ubuntu e openSUSE depois da instalação, e o `devbox`, um ambiente de terminal reproduzível para contêineres, VMs e WSL.
-- **[docker-web-lab](https://github.com/EuriandesJales/docker-web-lab)** · Docker Compose · laboratório pronto\
+- **[CasteloWebDocker](https://github.com/EuriandesJales/CasteloWebDocker)** · Docker Compose · laboratório pronto\
   WordPress e MySQL, com o banco em rede interna, volumes persistentes e verificação de saúde.
-- **[Estudos](https://github.com/EuriandesJales/Estudos)** · Obsidian · em uso contínuo\
+- **[GrimorioTech](https://github.com/EuriandesJales/GrimorioTech)** · Obsidian · em uso contínuo\
   Caderno aberto de redes, Linux, segurança e programação. Tem notas, scripts, provas de conceito e exercícios de Python, Java, HTML e CSS.
 - **[EmpendaTec](https://github.com/EuriandesJales/EmpendaTec)** · Python, CrewAI e Streamlit · arquivado como portfólio\
   Prova de conceito de um assistente com agentes de IA que responde a microempreendedores sobre preço, divulgação e tarefas repetitivas.
